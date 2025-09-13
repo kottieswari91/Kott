@@ -1,0 +1,203 @@
+/* Body and default */
+
+body {
+
+  margin: 0;
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background: #f9f9f9;
+
+  color: #333;
+
+}
+
+/* Navbar */
+
+.navbar {
+
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+
+  color: white;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 15px 20px;
+
+}
+
+.logo {
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+.nav-links a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+.menu-toggle {
+
+  display: none;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+  margin: 20px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+
+}
+
+#home {
+
+  background: #ffe4ec;
+
+}
+
+#education {
+
+  background: #e6f7ff;
+
+}
+
+#hobby {
+
+  background: #fff3cd;
+
+}
+
+#goal {
+
+  background: #e2ffe9;
+
+}
+
+#portfolio {
+
+  background: #f0e6ff;
+
+}
+
+#contact {
+
+  background: #d9f2f5;
+
+}
+
+/* Form styles */
+
+form input, form textarea {
+
+  width: 90%;
+
+  max-width: 400px;
+
+  padding: 10px;
+
+  margin: 10px auto;
+
+  border: 2px solid #ccc;
+
+  border-radius: 5px;
+  
+  display: block;
+
+}
+
+form button {
+
+  padding: 10px 25px;
+
+  background-color: #6a11cb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+form button:hover {
+
+  background-color: #4e0fa3;
+
+}
+
+/* Responsive Navbar */
+
+@media (max-width: 768px) {
+
+  .nav-links {
+
+    display: none;
+
+    flex-direction: column;
+
+    background: #6a11cb;
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 60px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+  }
+
+  .nav-links.show {
+
+    display: flex;
+
+  }
+
+  .menu-toggle {
+
+    display: block;
+
+    color: white;
+
+  }
+
+}
